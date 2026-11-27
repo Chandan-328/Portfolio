@@ -1,5 +1,5 @@
 import { useState, useMemo, useCallback } from 'react';
-import { Truck, Bot, ShoppingBag, Hash, Car, MousePointer, Wifi, BarChart2, ExternalLink, Lock, BookUser } from 'lucide-react';
+import { Truck, Bot, ShoppingBag, Hash, Car, MousePointer, Wifi, BarChart2, ExternalLink, Lock, BookUser, FileLock2 } from 'lucide-react';
 import { Github } from './SocialIcons';
 import { motion, AnimatePresence } from 'framer-motion';
 import { projects, projectCategories } from '../data/portfolioData';
@@ -14,7 +14,8 @@ const iconMap = {
   HandPointer: MousePointer,
   Wifi: Wifi,
   BarChart: BarChart2,
-  BookUser: BookUser
+  BookUser: BookUser,
+  FileLock2: FileLock2
 };
 
 const linkIconMap = {

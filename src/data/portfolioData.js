@@ -131,6 +131,18 @@ export const projects = [
     links: [
       { text: "Source Code", url: "https://github.com/Chandan-328/Addressbook-management-system", icon: "Github" }
     ]
+  },
+  {
+    id: 10,
+    title: "LSB Image Steganography",
+    description: "A command-line C utility that embeds and extracts secret text files (.txt, .c, .html) inside BMP images using Least Significant Bit (LSB) encoding. Features image capacity validation, magic-string signature verification, and lossless payload recovery.",
+    tech: ["C", "LSB Encoding", "File I/O", "GCC"],
+    category: "C / Systems",
+    icon: "FileLock2",
+    gradientClass: "bg-grad-sky",
+    links: [
+      { text: "Source Code", url: "https://github.com/Chandan-328/Lsb-image-stegnography", icon: "Github" }
+    ]
   }
 ];
 
