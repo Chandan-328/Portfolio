@@ -25,6 +25,30 @@ export const projectCategories = ["All", "Computer Vision", "Web Applications", 
 export const projects = [
   {
     id: 1,
+    title: "LSB Image Steganography",
+    description: "A command-line C utility that embeds and extracts secret text files (.txt, .c, .html) inside BMP images using Least Significant Bit (LSB) encoding. Features image capacity validation, magic-string signature verification, and lossless payload recovery.",
+    tech: ["C", "LSB Encoding", "File I/O", "GCC"],
+    category: "C / Systems",
+    icon: "FileLock2",
+    gradientClass: "bg-grad-sky",
+    links: [
+      { text: "Source Code", url: "https://github.com/Chandan-328/Lsb-image-stegnography", icon: "Github" }
+    ]
+  },
+  {
+    id: 2,
+    title: "Address Book Management System",
+    description: "A modular, menu-driven CLI application developed in C for managing contact records with persistent CSV storage. Features robust input validation, duplicate prevention, and multi-field search algorithms.",
+    tech: ["C", "File I/O", "Data Structures", "GCC"],
+    category: "C / Systems",
+    icon: "BookUser",
+    gradientClass: "bg-grad-teal",
+    links: [
+      { text: "Source Code", url: "https://github.com/Chandan-328/Addressbook-management-system", icon: "Github" }
+    ]
+  },
+  {
+    id: 3,
     title: "Forklifter Object Detection",
     description: "A specialized real-time computer vision system built on YOLOv11s. Designed to identify and track industrial forklifts in warehouse camera feeds to optimize safety and logistics operations.",
     tech: ["Python", "YOLOv11s", "OpenCV", "Roboflow"],
@@ -36,7 +60,7 @@ export const projects = [
     ]
   },
   {
-    id: 2,
+    id: 4,
     title: "Zoho Cliq Task Tracker Bot",
     description: "An enterprise-grade automation system mapping Zoho Cliq chat commands directly to Google Sheets using Apps Script Web App APIs. Parses `#update` commands for tracking daily tasks.",
     tech: ["JavaScript", "Deluge Script", "Google Apps Script", "Webhooks"],
@@ -48,7 +72,7 @@ export const projects = [
     ]
   },
   {
-    id: 3,
+    id: 5,
     title: "ShopHub E-Commerce",
     description: "A modern e-commerce storefront web application designed with type safety and optimized state management. Built with TypeScript and seamlessly deployed on Vercel.",
     tech: ["TypeScript", "React", "HTML5/CSS3", "Vercel"],
@@ -61,7 +85,7 @@ export const projects = [
     ]
   },
   {
-    id: 4,
+    id: 6,
     title: "Steel Rods Count & Detection",
     description: "An industrial computer vision script designed to count steel reinforcement rods in factory bundles. Reduces manual auditing overhead and error rates in steel shipping logs.",
     tech: ["Python", "YOLO", "OpenCV", "Image Processing"],
@@ -73,7 +97,7 @@ export const projects = [
     ]
   },
   {
-    id: 5,
+    id: 7,
     title: "Traffic Vehicle Detection",
     description: "A computer vision tracking script built for real-time vehicular counting and speed analysis on highways. Trained to extract multi-class vehicles from raw surveillance streams.",
     tech: ["Python", "YOLOv8", "OpenCV", "NumPy"],
@@ -85,7 +109,7 @@ export const projects = [
     ]
   },
   {
-    id: 6,
+    id: 8,
     title: "Virtual Gesture Cursor",
     description: "A touchless computer-human interaction (HCI) project. Leverages hand-landmark mapping to translate custom finger gestures into mouse cursor movements, clicks, and scrolling actions.",
     tech: ["Python", "MediaPipe", "OpenCV", "PyAutoGUI"],
@@ -97,7 +121,7 @@ export const projects = [
     ]
   },
   {
-    id: 7,
+    id: 9,
     title: "WiFi-Based V2V Communication",
     description: "An embedded hardware design implementing real-time vehicle-to-vehicle wireless communication using NodeMCU controllers. Enables localized crash warnings and sensor telemetry sharing.",
     tech: ["NodeMCU ESP8266", "Embedded C", "IoT", "Sensors"],
@@ -109,7 +133,7 @@ export const projects = [
     ]
   },
   {
-    id: 8,
+    id: 10,
     title: "Sante Price Index",
     description: "A clean, responsive web interface tracking market indices and product prices for Sante. Built as a lightweight, layout-focused frontend dashboard.",
     tech: ["HTML5", "CSS3", "JavaScript"],
@@ -118,30 +142,6 @@ export const projects = [
     gradientClass: "bg-grad-indigo",
     links: [
       { text: "Source Code", url: "https://github.com/Chandan-328/Sante-price-index", icon: "Github" }
-    ]
-  },
-  {
-    id: 9,
-    title: "Address Book Management System",
-    description: "A modular, menu-driven CLI application developed in C for managing contact records with persistent CSV storage. Features robust input validation, duplicate prevention, and multi-field search algorithms.",
-    tech: ["C", "File I/O", "Data Structures", "GCC"],
-    category: "C / Systems",
-    icon: "BookUser",
-    gradientClass: "bg-grad-teal",
-    links: [
-      { text: "Source Code", url: "https://github.com/Chandan-328/Addressbook-management-system", icon: "Github" }
-    ]
-  },
-  {
-    id: 10,
-    title: "LSB Image Steganography",
-    description: "A command-line C utility that embeds and extracts secret text files (.txt, .c, .html) inside BMP images using Least Significant Bit (LSB) encoding. Features image capacity validation, magic-string signature verification, and lossless payload recovery.",
-    tech: ["C", "LSB Encoding", "File I/O", "GCC"],
-    category: "C / Systems",
-    icon: "FileLock2",
-    gradientClass: "bg-grad-sky",
-    links: [
-      { text: "Source Code", url: "https://github.com/Chandan-328/Lsb-image-stegnography", icon: "Github" }
     ]
   }
 ];
